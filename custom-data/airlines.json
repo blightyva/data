@@ -1,5 +1,23 @@
 [
   {
+    "icao": "BLY",
+    "name": "Blighty Virtual Airlines",
+    "callsign": "BLIGHTY",
+    "virtual": true
+  },
+  {
+    "icao": "BLL",
+    "name": "Blighty Virtual Airlines (Logistics)",
+    "callsign": "LIFTER",
+    "virtual": true
+  },
+  {
+    "icao": "BLV",
+    "name": "Blighty Virtual Airlines (Executive)",
+    "callsign": "SCEPTRE",
+    "virtual": true
+  },
+  {
     "icao": "VNR",
     "name": "VinciAir",
     "callsign": "WINAIR",
